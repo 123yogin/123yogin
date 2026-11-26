@@ -16,6 +16,7 @@
 I build **web apps, cloud-native systems, and AI-powered tools** end to end — from React/TypeScript front-ends to Python, Node, and Java Spring Boot back-ends, deployed on AWS with Docker and Kubernetes. Based in **Gandhinagar, India**.
 
 - 🔭 **Currently building [Sammati](https://github.com/123yogin)** — a DPDP-compliant consent & data-rights platform for Indian healthcare, with a **tamper-evident, hash-chained audit ledger**. Runs locally on the Floci AWS emulator and deploys unchanged to AWS (RDS · S3 · SQS/Lambda · Kubernetes).
+- 💰 **Also building [DailyBudget](https://dailybudget.dpdns.org)**, an Android app for salaried Indians that reads bank SMS on the phone and shows one number: what you can spend today. It has an offline money advisor and no internet permission. Free salary and UPI calculators on the site.
 - 🌱 **Open source** — contributed an **AWS SQS adapter** to the [floci-io/floci-ui](https://github.com/floci-io/floci-ui/pull/137) local-cloud console.
 - 🎯 Open to **full-stack, backend, and cloud/AI engineering** roles.
 
