@@ -58,7 +58,7 @@ I build **web apps, cloud-native systems, and AI-powered tools** end to end — 
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#9](https://github.com/123yogin/oci-assume/pull/9) in [123yogin/oci-assume](https://github.com/123yogin/oci-assume)
+1. 🎉 Merged PR [#18](https://github.com/123yogin/oci-assume/pull/18) in [123yogin/oci-assume](https://github.com/123yogin/oci-assume)
 <!--END_SECTION:activity-->
 
 <br/>
