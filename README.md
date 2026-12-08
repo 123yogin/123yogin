@@ -75,7 +75,7 @@ Fixed prices, agreed before we start. **[See them on the site →](https://yogin
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#18](https://github.com/123yogin/oci-assume/pull/18) in [123yogin/oci-assume](https://github.com/123yogin/oci-assume)
+1. 🎉 Merged PR [#2](https://github.com/123yogin/the-agency/pull/2) in [123yogin/the-agency](https://github.com/123yogin/the-agency)
 <!--END_SECTION:activity-->
 
 <br/>
